@@ -9,6 +9,14 @@ If you're interested in any of the following working papers, please get in touch
 
 ---
 
+**Marinova, Dani M. & Hamidi, Qasim. "Measuring job discrimination in surveys: An experimental test of self-reports’ validity."**
+
+<details>
+<summary>Abstract</summary>
+Correspondence studies and list experiments are well suited to measuring job discrimination in hiring, but most other instances — in promotion, pay, dismissal, access to training, task allocation, and everyday interactions — escape these designs and can be captured only through self-reports. Self-reports, however, are vulnerable on two fronts: respondents must first retrieve relevant experiences from memory and then judge for themselves whether those experiences amount to discrimination. We focus on the former and test the validity of self-reported discrimination to recall bias through a survey experiment that randomly varies the order of the self-reported discrimination module. One arm presents a list of ten specific situations of mistreatment before a general discrimination question; the other presents the general question first, then the situations, then the general question again. Comparing reported discrimination across arms isolates the effect of cueing concrete experiences while re-asking the general question within respondents separates recovered recall from consistency pressure. Presenting the situations raised affirmative responses by nearly five percent and, among respondents reminded of an experience they had actually had, prompted nearly a third to revise an initial "no" to "yes". Asking the general question first, meanwhile, suppressed later reporting of the concrete events themselves. Across both arms, two in five respondents who reported a concrete adverse event declined to label it discriminatory. The conventional general survey question therefore masks order-sensitive shifts in reporting and hides the labeling gap. 
+ 
+---
+
 **Marinova, Dani M., [de Carvalho, Gabriela](https://scholar.google.com/citations?user=4N5F0gIAAAAJ&hl=en) & [González Motos, Sheila](https://scholar.google.com/citations?user=RCn34NAAAAAJ&hl=en) "Do equal, non-transferable parental leave rights change employer behavior? A post-reform correspondence test on job discrimination in Spain." [Pre-registration](https://osf.io/mre6p).**
 
 <details>
